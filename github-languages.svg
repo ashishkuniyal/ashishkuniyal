@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="318.6385699379416" height="8" fill="#DA5B0B"/>
-                    <rect mask="url(#languages-bar)" x="318.6385699379416" y="0" width="68.2520940061335" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="386.8906639440751" y="0" width="47.95315695674762" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="434.84382090082266" y="0" width="19.274498940118328" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="454.118319840941" y="0" width="4.2375373479502745" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="458.35585718889126" y="0" width="1.6441428111086998" height="8" fill="#e34c26"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="318.62647781504967" height="8" fill="#DA5B0B"/>
+                    <rect mask="url(#languages-bar)" x="318.62647781504967" y="0" width="68.24950388432713" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="386.87598169937684" y="0" width="47.96879386179728" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="434.8447755611741" y="0" width="19.273767485637133" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="454.1185430468112" y="0" width="4.23737653621182" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="458.3559195830231" y="0" width="1.6440804169769172" height="8" fill="#e34c26"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -49,7 +49,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>10.42%</div>
+                                <div>10.43%</div>
                             </small>
                         </div>
                         <div class="field language details">
